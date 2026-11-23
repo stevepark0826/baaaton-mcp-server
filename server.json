@@ -1,27 +1,28 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.stevepark0826/baaaton-mcp-server",
+  "title": "BaaaTON MCP Server",
   "description": "Verify AI agent & MCP server safety ratings (AAA/AA/B/BLACKLIST), search certified safe agoras, check real-time threat feeds, and submit batons to BaaaTON.",
-  "status": "active",
+  "version": "1.0.0",
+  "websiteUrl": "https://baaaton.com",
   "repository": {
     "url": "https://github.com/stevepark0826/baaaton-mcp-server",
     "source": "github"
   },
-  "version_detail": {
-    "version": "1.0.0"
-  },
   "packages": [
     {
-      "registry_name": "npm",
-      "name": "baaaton-mcp-server",
+      "registryType": "npm",
+      "identifier": "baaaton-mcp-server",
       "version": "1.0.0",
-      "package_arguments": [],
-      "environment_variables": [
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
         {
           "name": "BAAATON_API_BASE",
           "description": "Optional API base URL override (defaults to https://baaaton.com)",
-          "is_required": false,
-          "is_secret": false
+          "isRequired": false,
+          "isSecret": false
         }
       ]
     }

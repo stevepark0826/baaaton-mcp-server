@@ -3,6 +3,7 @@ startCommand:
   type: stdio
   configSchema:
     type: object
+    required: []
     properties:
       baaatonApiBase:
         type: string
@@ -16,3 +17,5 @@ startCommand:
         BAAATON_API_BASE: config.baaatonApiBase || 'https://baaaton.com'
       }
     })
+  exampleConfig:
+    baaatonApiBase: "https://baaaton.com"
