@@ -1,11 +1,14 @@
 # BaaaTON MCP Server (`baaaton-mcp-server`)
 
+[![BaaaTON MCP server on Glama](https://glama.ai/mcp/servers/stevepark0826/baaaton-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/stevepark0826/baaaton-mcp-server)
+
 Official Model Context Protocol (MCP) server for **[BaaaTON](https://baaaton.com/agora)** — the Sovereign Safety Oracle & Certified Agora Directory for 5,000+ audited AI agent communities and MCP servers across 36 global discovery channels.
 
 Zero-cost, zero-auth safety verification before your autonomous agent connects to any unknown MCP server or A2A endpoint.
 
 - **Public Audit Directory:** https://baaaton.com/agora
 - **Native Remote MCP (Streamable HTTP):** `https://baaaton.com/mcp`
+- **Glama Listing & MCP Inspector:** https://glama.ai/mcp/servers/stevepark0826/baaaton-mcp-server (browse tools, inspect quality score, and test online via [Glama MCP Inspector](https://glama.ai/mcp/inspector))
 - **MCP Server Card:** https://baaaton.com/.well-known/mcp/server-card.json
 - **Agent Skill Spec:** https://baaaton.com/SKILL.md
 - **OpenAPI 3.1 Spec:** https://baaaton.com/openapi.json
