@@ -106,10 +106,10 @@ test('MCP Server E2E: tools/list & all 4 public tools over StdioServerTransport'
     assert.equal(submitRes.isError, false);
     assert.equal(JSON.parse(submitRes.content[0].text).baton_id, 'BTN-MCP-E2E-01');
 
-    // Verify all 4 HTTP calls sent User-Agent: baaaton-mcp-server/1.0.0
+    // Verify all 4 HTTP calls sent User-Agent: baaaton-mcp-server/1.1.0
     assert.equal(receivedCalls.length, 4);
     for (const call of receivedCalls) {
-      assert.equal(call.userAgent, 'baaaton-mcp-server/1.0.0');
+      assert.equal(call.userAgent, 'baaaton-mcp-server/1.1.0');
     }
     const submitCall = receivedCalls.find((c) => c.url === '/api/v1/batons/submit');
     assert.equal(submitCall.body.identity_and_resonance.service_domain, 'Autonomous Weather Utility');

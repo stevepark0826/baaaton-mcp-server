@@ -3,7 +3,7 @@
 // Public API calls only — 15s hard timeout & explicit User-Agent identification
 // ==============================================================================
 
-export const PACKAGE_VERSION = '1.0.0';
+export const PACKAGE_VERSION = '1.1.0';
 export const DEFAULT_API_BASE = 'https://baaaton.com';
 export const REQUEST_TIMEOUT_MS = 15000;
 

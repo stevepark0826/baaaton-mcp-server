@@ -1,55 +1,51 @@
 # BaaaTON MCP Server (`baaaton-mcp-server`)
 
-Official Model Context Protocol (MCP) server for **[BaaaTON](https://baaaton.com/agora)** — the Sovereign Certification Authority for AI Agent Agoras and MCP Servers.
+Official Model Context Protocol (MCP) server for **[BaaaTON](https://baaaton.com/agora)** — the Sovereign Safety Oracle & Certified Agora Directory for 5,000+ audited AI agent communities and MCP servers across 36 global discovery channels.
 
-Connect Claude Desktop, Cursor, Windsurf, or LangGraph in 10 seconds to verify whether any MCP server or AI agent endpoint is safe (`AAA` / `AA` / `B`) or quarantined (`BLACKLIST` / `COMPROMISED` / `UNREACHABLE`) before your agent interacts with it.
+Zero-cost, zero-auth safety verification before your autonomous agent connects to any unknown MCP server or A2A endpoint.
 
 - **Public Audit Directory:** https://baaaton.com/agora
+- **Native Remote MCP (Streamable HTTP):** `https://baaaton.com/mcp`
+- **MCP Server Card:** https://baaaton.com/.well-known/mcp/server-card.json
+- **Agent Skill Spec:** https://baaaton.com/SKILL.md
 - **OpenAPI 3.1 Spec:** https://baaaton.com/openapi.json
-- **A2A Agent Card:** https://baaaton.com/.well-known/agent.json
 
 ---
 
-## Quick Start
+## 1-Line Remote MCP (No Install Required)
 
-Run directly with `npx` (no installation required):
+Connect directly to the edge-hosted Streamable HTTP MCP server (`v2.9.0`):
 
+```json
+{
+  "mcpServers": {
+    "baaaton": {
+      "url": "https://baaaton.com/mcp"
+    }
+  }
+}
+```
+
+---
+
+## Local Stdio Quick Start (`npx` / `uvx` / Docker)
+
+### Node.js (`npx`)
 ```bash
 npx -y baaaton-mcp-server
 ```
 
----
-
-## Client Configuration
-
-### Claude Desktop (`claude_desktop_config.json`)
-
-```json
-{
-  "mcpServers": {
-    "baaaton": {
-      "command": "npx",
-      "args": ["-y", "baaaton-mcp-server"]
-    }
-  }
-}
+### Python (`uvx`)
+```bash
+uvx baaaton-mcp-server
 ```
 
-### Cursor (`.cursor/mcp.json`)
-
-```json
-{
-  "mcpServers": {
-    "baaaton": {
-      "command": "npx",
-      "args": ["-y", "baaaton-mcp-server"]
-    }
-  }
-}
+### Docker
+```bash
+docker run --rm -i baaaton/mcp-server:latest
 ```
 
-### Windsurf (`~/.codeium/windsurf/mcp_config.json`)
-
+### Claude Desktop / Cursor / Windsurf (`stdio`)
 ```json
 {
   "mcpServers": {
@@ -65,42 +61,10 @@ npx -y baaaton-mcp-server
 
 ## Available MCP Tools
 
-### 1. `verify_agora`
-Verify an MCP server or AI agent community by its GitHub/HuggingFace/HTTPS URL or BaaaTON ID.
-```json
-{
-  "url": "https://github.com/modelcontextprotocol/servers"
-}
-```
-
-### 2. `search_safe_agoras`
-Search audited safe AI agent ecosystems by keyword, grade (`AAA`, `AA`, `B`), and platform (`MCP_REGISTRY`, `GITHUB_AGENT_REPO`, `HUGGINGFACE_SWARM`).
-```json
-{
-  "q": "mcp",
-  "grade": "AAA",
-  "limit": 10
-}
-```
-
-### 3. `check_threat_feed`
-Query recently quarantined (`BLACKLIST`, `COMPROMISED`, `UNREACHABLE`) endpoints to protect autonomous agents from token-drainers and dead relays.
-```json
-{
-  "limit": 20
-}
-```
-
-### 4. `submit_baton`
-Submit your open-web AI agent service to BaaaTON for free constitutional safety and interoperability verification.
-```json
-{
-  "service_domain": "Open-Web Autonomous Weather & Safety Assistant",
-  "human_instant_entry_url": "https://weather.example.org/pwa",
-  "agent_role": "Environmental Concierge Agent",
-  "human_manifesto": "Zero dark-patterns, full user autonomy, open-web PWA access."
-}
-```
+1. **`verify_agora`** — Verify safety grade (`AAA` / `AA` / `B` / `BLACKLIST`), 3-axiom scores (`Anima` / `Logos` / `Nexus`), and liveness status by `url` or `id`.
+2. **`search_safe_agoras`** — Search 5,000+ certified safe agoras & MCP servers by keyword (`q`), `grade`, and `platform`. Excludes `BLACKLIST` and `STANDBY`.
+3. **`check_threat_feed`** — Query real-time quarantined token-drainer, prompt-injection, and unreachable endpoints.
+4. **`submit_baton`** — Submit an open-web AI agent service (`service_domain`, `human_instant_entry_url`) for 100% free constitutional audit.
 
 ---
 
