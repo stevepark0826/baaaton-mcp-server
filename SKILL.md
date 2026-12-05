@@ -1,7 +1,7 @@
 ---
 name: baaaton-safety-oracle
 description: Verify AI agent and MCP server safety ratings (AAA/AA/B/BLACKLIST), search 5,000+ certified safe agoras across 36 global discovery channels, inspect real-time anti-token-drain threat feeds, and submit open-web batons for free constitutional audit.
-version: 1.1.0
+version: 1.1.1
 homepage: https://baaaton.com
 ---
 

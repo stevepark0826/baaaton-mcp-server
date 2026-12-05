@@ -1,6 +1,6 @@
 {
   "name": "baaaton-mcp-server",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "mcpName": "com.baaaton/mcp-server",
   "description": "Official Model Context Protocol (MCP) server for BaaaTON — verify AI agent & MCP server safety ratings (AAA/AA/B/BLACKLIST), search 5,000+ certified agoras across 36 global channels, check anti-drainer threat feeds, and submit batons.",
   "type": "module",

@@ -3,7 +3,7 @@
   "name": "com.baaaton/mcp-server",
   "title": "BaaaTON Sovereign Safety Oracle",
   "description": "Autonomous AI agent & MCP server safety oracle — verify AAA/AA/B/BLACKLIST ratings across 5,000+ certified agoras and 36 global discovery channels.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://baaaton.com/agora",
   "repository": {
     "url": "https://github.com/stevepark0826/baaaton-mcp-server",
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "baaaton-mcp-server",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "transport": {
         "type": "stdio"
       },
