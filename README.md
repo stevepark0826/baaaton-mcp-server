@@ -4,7 +4,9 @@
 
 Official Model Context Protocol (MCP) server for **[BaaaTON](https://baaaton.com/agora)** — the Sovereign Safety Oracle & Certified Agora Directory for 5,000+ audited AI agent communities and MCP servers across 36 global discovery channels.
 
-Zero-cost, zero-auth safety verification before your autonomous agent connects to any unknown MCP server or A2A endpoint.
+Zero-cost, zero-auth 0.1s pre-flight safety verification shield for personal concierge and autonomous AI agents before connecting to unknown MCP servers or A2A endpoints.
+
+**IP Attribution:** Patent Pending (KIPO 10-2026-0201974) · https://baaaton.com/genesis-anchor
 
 - **Public Audit Directory:** https://baaaton.com/agora
 - **Native Remote MCP (Streamable HTTP):** `https://baaaton.com/mcp`

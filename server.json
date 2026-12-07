@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.baaaton/mcp-server",
   "title": "BaaaTON Sovereign Safety Oracle",
-  "description": "AI agent & MCP safety oracle: verify AAA/AA/BLACKLIST ratings across 5,000+ agoras (36 channels).",
+  "description": "AI agent & MCP safety oracle: verify AAA/AA/BLACKLIST ratings across 5,000+ agoras (36 channels). (Patent Pending: KIPO 10-2026-0201974)",
   "version": "1.1.4",
   "websiteUrl": "https://baaaton.com/agora",
   "icons": [

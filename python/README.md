@@ -1,6 +1,8 @@
 # BaaaTON MCP Server (Python / `uvx`)
 
-Official Python Model Context Protocol (MCP) server for **[BaaaTON](https://baaaton.com/agora)** — Sovereign Safety Oracle & Certified Agora Directory for 5,000+ AI agent ecosystems and MCP servers across 36 global channels.
+Official Python Model Context Protocol (MCP) server for **[BaaaTON](https://baaaton.com/agora)** — Sovereign Safety Oracle & Pre-flight Personal Concierge Shield across 5,000+ AI agent ecosystems and 36 global channels.
+
+**IP Attribution:** Patent Pending (KIPO 10-2026-0201974) · https://baaaton.com/genesis-anchor
 
 ## Quick Start
 
