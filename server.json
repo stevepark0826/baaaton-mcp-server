@@ -3,7 +3,7 @@
   "name": "com.baaaton/mcp-server",
   "title": "BaaaTON Sovereign Safety Oracle",
   "description": "MCP safety oracle: 3-tier trust pyramid, Rug-Pull Sentinel & Ed25519 JWKS. (KIPO 10-2026-0201974)",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "websiteUrl": "https://baaaton.com/agora",
   "icons": [
     {
@@ -29,7 +29,7 @@
     {
       "registryType": "npm",
       "identifier": "baaaton-mcp-server",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "transport": {
         "type": "stdio"
       },
