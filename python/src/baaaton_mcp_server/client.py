@@ -8,7 +8,7 @@ from urllib.parse import urlencode
 
 import httpx
 
-PACKAGE_VERSION = "1.0.0"
+PACKAGE_VERSION = "1.2.0"
 DEFAULT_API_BASE = "https://baaaton.com"
 REQUEST_TIMEOUT_SEC = 15.0
 
@@ -79,6 +79,7 @@ class BaaatonPublicClient:
         self,
         q: str | None = None,
         grade: str | None = None,
+        trust_tier: str | None = None,
         platform: str | None = None,
         limit: int = 20,
     ) -> dict[str, Any]:
@@ -87,13 +88,21 @@ class BaaatonPublicClient:
             params["q"] = q
         if grade:
             params["grade"] = grade
+        if trust_tier:
+            params["trust_tier"] = trust_tier
         if platform:
             params["platform"] = platform
         return await self._request("GET", f"/api/v1/agoras/search?{urlencode(params)}")
 
+    async def get_agora_evidence(self, agora_id: str) -> dict[str, Any]:
+        return await self._request("GET", f"/api/v1/agoras/{agora_id.strip()}/evidence")
+
     async def check_threat_feed(self, limit: int = 20) -> dict[str, Any]:
         clamped = max(1, min(50, limit))
         return await self._request("GET", f"/api/v1/threat-feed?limit={clamped}")
+
+    async def get_threat_blocklist(self) -> dict[str, Any]:
+        return await self._request("GET", "/.well-known/threat-blocklist.json")
 
     async def submit_baton(
         self,

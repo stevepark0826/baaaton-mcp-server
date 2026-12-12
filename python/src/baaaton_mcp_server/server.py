@@ -15,7 +15,7 @@ _client = BaaatonPublicClient()
 
 @mcp.tool()
 async def verify_agora(url: str | None = None, id: str | None = None) -> str:
-    """Verify BaaaTON safety rating (AAA/AA/B/BLACKLIST), 3-axiom scores, and liveness."""
+    """Verify BaaaTON trust_tier (SANCTUARY/LIVE_PROBED/RADAR_INDEX), dual vectors, Rug-Pull Sentinel hash, safe_alternatives, and Ed25519 attestation."""
     if not url and not id:
         return json.dumps({"error": "Provide either url or id."}, indent=2)
     res = await _client.verify_agora(url=url, agora_id=id)
@@ -26,11 +26,21 @@ async def verify_agora(url: str | None = None, id: str | None = None) -> str:
 async def search_safe_agoras(
     q: str | None = None,
     grade: Literal["AAA", "AA", "B"] | None = None,
+    trust_tier: Literal["SANCTUARY", "LIVE_PROBED", "RADAR_INDEX"] | None = None,
     platform: str | None = None,
     limit: int = 20,
 ) -> str:
-    """Search 5,000+ BaaaTON-audited safe AI agent agoras and MCP servers."""
-    res = await _client.search_safe_agoras(q=q, grade=grade, platform=platform, limit=limit)
+    """Search BaaaTON-audited safe AI agent agoras sorted SANCTUARY-first."""
+    res = await _client.search_safe_agoras(
+        q=q, grade=grade, trust_tier=trust_tier, platform=platform, limit=limit
+    )
+    return json.dumps(res["data"], indent=2)
+
+
+@mcp.tool()
+async def get_agora_evidence(id: str) -> str:
+    """Fetch verifiable MCP schema probe timeline, clean streak, dual vectors, and Ed25519 attestation."""
+    res = await _client.get_agora_evidence(agora_id=id)
     return json.dumps(res["data"], indent=2)
 
 
@@ -38,6 +48,13 @@ async def search_safe_agoras(
 async def check_threat_feed(limit: int = 20) -> str:
     """Query the real-time feed of quarantined (BLACKLIST/COMPROMISED/UNREACHABLE) endpoints."""
     res = await _client.check_threat_feed(limit=limit)
+    return json.dumps(res["data"], indent=2)
+
+
+@mcp.tool()
+async def check_threat_blocklist() -> str:
+    """Download the Ed25519-signed machine threat blocklist (/.well-known/threat-blocklist.json)."""
+    res = await _client.get_threat_blocklist()
     return json.dumps(res["data"], indent=2)
 
 
