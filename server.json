@@ -2,14 +2,16 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.baaaton/mcp-server",
   "title": "BaaaTON Sovereign Safety Oracle",
-  "description": "AI agent & MCP safety oracle: 3-tier trust pyramid (SANCTUARY/LIVE_PROBED/RADAR_INDEX), Rug-Pull Sentinel, Ed25519 JWKS attestations & signed threat blocklist. (Patent Pending: KIPO 10-2026-0201974)",
+  "description": "MCP safety oracle: 3-tier trust pyramid, Rug-Pull Sentinel & Ed25519 JWKS. (KIPO 10-2026-0201974)",
   "version": "1.2.0",
   "websiteUrl": "https://baaaton.com/agora",
   "icons": [
     {
       "src": "https://baaaton.com/icon.svg",
       "mimeType": "image/svg+xml",
-      "sizes": ["any"],
+      "sizes": [
+        "any"
+      ],
       "theme": "dark"
     }
   ],
@@ -27,7 +29,7 @@
     {
       "registryType": "npm",
       "identifier": "baaaton-mcp-server",
-      "version": "1.2.0",
+      "version": "1.1.1",
       "transport": {
         "type": "stdio"
       },
